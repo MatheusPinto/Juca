@@ -1,0 +1,28 @@
+menu "Juca micro-ROS & Wi-Fi Configuration"
+
+    config ESP_WIFI_SSID
+        string "WiFi SSID"
+        default "myssid"
+        help
+            SSID (network name) the robot connects to. Used by the micro-ROS
+            example task (main/example_tasks/micro_ros_task.c).
+
+    config ESP_WIFI_PASSWORD
+        string "WiFi Password"
+        default "mypassword"
+        help
+            WiFi password (WPA2 or newer).
+
+    config MICRO_ROS_AGENT_IP
+        string "Micro-ROS Agent IP"
+        default "192.168.1.100"
+        help
+            IPv4 address of the machine running the micro-ROS agent.
+
+    config MICRO_ROS_AGENT_PORT
+        string "Micro-ROS Agent Port"
+        default "8888"
+        help
+            UDP port of the micro-ROS agent.
+
+endmenu
